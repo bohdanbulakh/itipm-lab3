@@ -1,0 +1,14 @@
+{
+  "name": "repo",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "sonar": "sonar -Dsonar.host.url=http://localhost:9000 -Dsonar.token=sqp_5a08fcaf5bd58bc549f94467e188d6b1759d6c75 -Dsonar.projectKey=itimp-lab3"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
